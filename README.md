@@ -1,5 +1,8 @@
 <img width="258" height="67" alt="image" src="https://github.com/user-attachments/assets/5223f4c1-2c52-4c54-a016-e262c8c2a0b5" /> boiiiiii stop playin in my face KARIN this is exactly why i asked i knew u were gonna make up some bullshit. And loook who deleted their github... AGAIN! <img width="259" height="21" alt="image" src="https://github.com/user-attachments/assets/5ddc3023-16a6-40bf-9edb-33b0bc668052" /> Bruhhh sorry for constantly deleting my account and becoming a new person to avoid the fact that im a predatorrrr,,,,,,,,brruhhh i just be making mistakesss bruhhh
 
+<img width="157" height="325" alt="image" src="https://github.com/user-attachments/assets/2e61d9bd-f2af-4f26-a234-5ff46f315a5e" />
+<img width="426" height="67" alt="image" src="https://github.com/user-attachments/assets/5859858d-7c16-45ef-9c58-ecc10d940a66" /> this is maggots new strawpage btw lol wlfs new user is PartyT1me
+
 
 <img width="1881" height="400" alt="Untitled design (1)" src="https://github.com/user-attachments/assets/6473c34c-9a96-4e1d-8917-66ec3ff4434b" />
 <img width="400" alt="confetti" src="https://github.com/user-attachments/assets/dcbce86e-4769-468a-bf79-3d58767c545a" /><img width="400" alt="confetti" src="https://github.com/user-attachments/assets/dcbce86e-4769-468a-bf79-3d58767c545a" />

@@ -46,6 +46,4 @@ wip
 wip
 </details>
 </div>
-wip
-</details>
-</div>
+

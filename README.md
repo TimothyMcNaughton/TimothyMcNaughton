@@ -15,7 +15,8 @@
 
  <br><br>
     
-   [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=oleo+script+1&size=20&pause=1000&color=00FA85&width=900&center=true&lines=If+I+die+nd+go+2+hell+real+soon,,;It'll+appear+2+me+az+this+room!!;Nd+4+eternity+I'd+lay+in+bed;In+my+boxers,+half+stoned,+with+a+pillow+under+my+head!!!;I'd+b+chatting+on+the+interweb;Maggots+prey+upon+the+living+ded!;I+had+no+interezt+in+the+things+she+said;On+the+phone+everday;I'll+permanently+hit+the+hay!!!)](https://git.io/typing-svg)<img width="25" height="32" alt="Candy" src="https://github.com/user-attachments/assets/9f3e9069-0914-4100-a63c-3d8bcc17ecc5" />
+   [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=oleo+script+1&size=20&pause=1000&color=00FA85&width=900&center=true&lines=If+I+die+nd+go+2+hell+real+soon,,;It'll+appear+2+me+az+this+room!!;Nd+4+eternity+I'd+lay+in+bed;In+my+boxers,+half+stoned,+with+a+pillow+under+my+head!!!;I'd+b+chatting+on+the+interweb;Maggots+prey+upon+the+living+ded!;I+had+no+interezt+in+the+things+she+said;On+the+phone+everday;I'll+permanently+hit+the+hay!!!)](https://git.io/typing-svg)<img width="25" height="32" alt="Candy" src="https://github.com/user-attachments/assets/9f3e9069-0914-4100-a63c-3d8bcc17ecc5" /><img width="99" height="56" alt="Edgar animation" src="https://github.com/user-attachments/assets/4e9efc77-89d9-4575-b22f-0543a3780d90" />
+
 
 <br><br>
 

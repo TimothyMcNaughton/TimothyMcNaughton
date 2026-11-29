@@ -32,3 +32,9 @@
 <img width="150" height="20" alt="e12" src="https://github.com/user-attachments/assets/a16a1d63-49a8-42b0-b8c3-313019715a77" /><img width="150" height="20" alt="d17" src="https://github.com/user-attachments/assets/b9c84ee8-7c99-4a3e-97ef-e81481eeb491" /><img width="150" height="20" alt="a3" src="https://github.com/user-attachments/assets/74bdb47d-501b-4ac3-a00a-f93299a4e6ba" />
 <img width="3384" height="354" alt="pom poms" src="https://github.com/user-attachments/assets/d59eccba-315d-47de-92dd-da3831b9a26c" />
 
+<div align="center">
+<details>
+<summary> ᖴIᑕTIOᑎᗩᒪ OTᕼEᖇᔕ! ᗪOᑌᗷᒪEᔕ ᗪᑎI!! </summary>
+wip
+</details>
+</div>

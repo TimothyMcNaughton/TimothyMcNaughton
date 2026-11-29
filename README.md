@@ -1,4 +1,5 @@
 does anyone wanna be friends im lonely
+<br><br>
 <img width="258" height="67" alt="image" src="https://github.com/user-attachments/assets/5223f4c1-2c52-4c54-a016-e262c8c2a0b5" /> boiiiiii stop playin in my face KARIN this is exactly why i asked i knew u were gonna make up some bullshit. And loook who deleted their github... AGAIN! <img width="259" height="21" alt="image" src="https://github.com/user-attachments/assets/5ddc3023-16a6-40bf-9edb-33b0bc668052" /> Bruhhh sorry for constantly deleting my account and becoming a new person to avoid the fact that im a predatorrrr,,,,,,,,brruhhh i just be making mistakesss bruhhh
 
 <img width="157" height="325" alt="image" src="https://github.com/user-attachments/assets/2e61d9bd-f2af-4f26-a234-5ff46f315a5e" />

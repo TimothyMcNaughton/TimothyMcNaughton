@@ -34,7 +34,7 @@
 <img width="150" height="20" alt="e12" src="https://github.com/user-attachments/assets/a16a1d63-49a8-42b0-b8c3-313019715a77" /><img width="150" height="20" alt="d17" src="https://github.com/user-attachments/assets/b9c84ee8-7c99-4a3e-97ef-e81481eeb491" /><img width="150" height="20" alt="a3" src="https://github.com/user-attachments/assets/74bdb47d-501b-4ac3-a00a-f93299a4e6ba" />
 <img width="3384" height="354" alt="pom poms" src="https://github.com/user-attachments/assets/d59eccba-315d-47de-92dd-da3831b9a26c" />
 
-<img width="500" alt="Royal" src="https://github.com/user-attachments/assets/d7519c28-b547-4160-8364-f96d5c4420d8" /><p align="center"><a href="https://github.com/kittinan/spotify-github-profile">
+<img width="400" alt="Dinosaurchestra spin cd" src="https://github.com/user-attachments/assets/5c775b61-c100-49fa-92aa-8d4cdfc72cab" /><p align="right"><a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31xfnfzj3vkm6dqted6m4qg2wwpu&cover_image=true&theme=default&show_offline=false&background_color=ff0088&interchange=false&profanity=false&hide_remaster=false&bar_color=00ff91&width=200"></a></p>
 
 <div align="center">

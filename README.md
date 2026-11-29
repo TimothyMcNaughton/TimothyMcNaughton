@@ -40,8 +40,6 @@ wip
 </div>
 <div align="center">
 <details>
-<summary><div align="center">
-<details>
 <summary> ᖴIᑕTIOᑎᗩᒪ OTᕼEᖇᔕ! ᗪOᑌᗷᒪEᔕ ᗪᑎI!! </summary>
 wip
 </details>

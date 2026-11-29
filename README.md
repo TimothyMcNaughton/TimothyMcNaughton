@@ -41,7 +41,7 @@ wip
 <div align="center">
 <details>
 <summary> ᑭᗩᔕT ᒪIᖴE ᑭᗩᖇTᑎEᖇᔕ! YᑌᗰEᔕ ᗪᑎI </summary>
-wip
+ note: I do not feel any sexual and/or romantic attraction to most of these partners. If I do, they are listed in the yumeship section :) wip
 </details>
 </div>
 <img width="3384" height="354" alt="pom poms" src="https://github.com/user-attachments/assets/d59eccba-315d-47de-92dd-da3831b9a26c" />

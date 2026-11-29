@@ -1,4 +1,4 @@
-does anyone wanna be friends im lonely
+does anyone wanna be friends im lonely also go leave stuff on my tree
 <br><br>
 <img width="258" height="67" alt="image" src="https://github.com/user-attachments/assets/5223f4c1-2c52-4c54-a016-e262c8c2a0b5" /> boiiiiii stop playin in my face KARIN this is exactly why i asked i knew u were gonna make up some bullshit. And loook who deleted their github... AGAIN! <img width="259" height="21" alt="image" src="https://github.com/user-attachments/assets/5ddc3023-16a6-40bf-9edb-33b0bc668052" /> Bruhhh sorry for constantly deleting my account and becoming a new person to avoid the fact that im a predatorrrr,,,,,,,,brruhhh i just be making mistakesss bruhhh
 
@@ -25,7 +25,7 @@ does anyone wanna be friends im lonely
 
 <div align="center">
  
-ִֶָ🪽་༘[ᗩTᗩ](https://timmymcnaughtons.atabook.org/)಄[ᗰᗩGGOTᔕ ᗪOᑕ 1](https://docs.google.com/document/d/1Ubq6HyxtDeAL61xFY5KmYQt6UC6MJ8yxQHa-MpwJk8c/edit?tab=t.0)಄[ᗰᗩGGOTᔕ ᗪOᑕ 2](https://docs.google.com/document/d/1hbPU59Z7l1uijMK4FmM77pVJdzCb4hSraEpPtnn1aeQ/edit?tab=t.0)🪼⋆｡𖦹°🫧⋆.ೃ࿔*:･
+ִֶָ🪽་༘[ᗩTᗩ](https://timmymcnaughtons.atabook.org/)಄[ᗰᗩGGOTᔕ ᗪOᑕ 1](https://docs.google.com/document/d/1Ubq6HyxtDeAL61xFY5KmYQt6UC6MJ8yxQHa-MpwJk8c/edit?tab=t.0)಄[ᗰᗩGGOTᔕ ᗪOᑕ 2](https://docs.google.com/document/d/1hbPU59Z7l1uijMK4FmM77pVJdzCb4hSraEpPtnn1aeQ/edit?tab=t.0)಄[ᗪEᑕO ᗰY TᖇEE](https://decomytree.net/t/R24hHx)🪼⋆｡𖦹°🫧⋆.ೃ࿔*:･
 
 </div>
 <div align="center">

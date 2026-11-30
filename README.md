@@ -1,5 +1,4 @@
-does anyone wanna be friends im lonely 
-I got maggots account BANNED HAHAHAAHHUAHHUSHAUSHSUDHAUHUSHUHSDUSHDUAS
+I love how people think me going through severe paranoia and anxiety which lasted for atleast a week is sooo fucking funny
 <img width="1881" height="400" alt="Untitled design (1)" src="https://github.com/user-attachments/assets/6473c34c-9a96-4e1d-8917-66ec3ff4434b" />
 <img width="400" alt="confetti" src="https://github.com/user-attachments/assets/dcbce86e-4769-468a-bf79-3d58767c545a" /><img width="400" alt="confetti" src="https://github.com/user-attachments/assets/dcbce86e-4769-468a-bf79-3d58767c545a" />
 

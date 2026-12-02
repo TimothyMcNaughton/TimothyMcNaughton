@@ -11,7 +11,7 @@
   </tr>
   <tr>
     <th align="center">⠀⠀⠀⠀:3<br> 
-Ill be back tomorrow on ponytown dont mass report me and make fun of me harming myself because i blocked you
+back on ponytown sometime today ^_^
   
   i officially have 1 friend lol ccsan soomeone be my friend pls also why is everyone so fucking mean i try my absolute hardest to be nice
 

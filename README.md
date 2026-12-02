@@ -11,7 +11,7 @@
   </tr>
   <tr>
     <th align="center">⠀⠀⠀⠀:3<br> 
-cutting my break short because schools ending early :) I'll be back on ponytown in 2 days
+Ill be back tomorrow on ponytown dont mass report me and make fun of me harming myself because i blocked you
   
   i officially have 1 friend lol ccsan soomeone be my friend pls also why is everyone so fucking mean i try my absolute hardest to be nice
 

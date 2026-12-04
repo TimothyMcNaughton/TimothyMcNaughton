@@ -13,10 +13,11 @@
     <th align="center">⠀⠀⠀⠀:3<br> 
  I'm going to change this soon
 
-      
+<br><br>      
 10:35 AM[Spawn nurse] 'Dni' thats YOUR crowd
 10:35 AM[Spawn nurse] LIT HIS CROWD
 10:35 AM[Le spawn nurse] Whats with darks and just hating on their own species
+<br><br>
 bro missed le new update
 
 

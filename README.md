@@ -13,6 +13,13 @@
     <th align="center">⠀⠀⠀⠀:3<br> 
  I'm going to change this soon
 
+      
+10:35 AM[Spawn nurse] 'Dni' thats YOUR crowd
+10:35 AM[Spawn nurse] LIT HIS CROWD
+10:35 AM[Le spawn nurse] Whats with darks and just hating on their own species
+bro missed le new update
+
+
   Btw what popfetti has been doing to domo is disgusting because wdym youre bullying someone because theyre self harming <img width="186" height="37" alt="Screenshot 2026-12-01 195347" src="https://github.com/user-attachments/assets/f7711e4a-c49c-4684-bc09-a356e62a7ead" />  Before any loser comes to my ata saying 'OH BUT YOU WERE SAYING THIS AND THIS ABOUT DOMOS SELF HARM-' shh. I was not bullying domo for self harming, I was actually horribly concerned. I told soap and whoever else I was with at the time because I felt mildly uncomfortable, which I shouldve told domo when she was talking about it but despite me being friends with domo i was a bit nervous to say anything lol. Also whoevers saying I said domo sent me self harm what??????????? Domo has never and WOULD never do that, you guys just be saying shit
 
 </table>

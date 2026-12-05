@@ -17,6 +17,11 @@
 erm actually im timmy mcnaughton not timmy turner get it right
 <br>
 <img width="350" height="251" alt="image" src="https://github.com/user-attachments/assets/f47e1389-c6df-4ec6-a9dd-977bb4108833" />
+<br>
+im so fucking sorry i baked it into a cookie
+<br>
+<img width="350" height="251" alt="cookie-oven-560" src="https://github.com/user-attachments/assets/78c23601-7faa-4f70-bdc9-2ae948a829e1" />
+
 
 
 

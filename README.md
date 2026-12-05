@@ -13,6 +13,9 @@
     <th align="center">⠀⠀⠀⠀:3<br> 
 
 <img width="350" height="251" alt="Screenshot 2026-12-05 123444" src="https://github.com/user-attachments/assets/d64c7a60-52a1-4179-bca4-67d5189f8f83" />
+erm actually im timmy mcnaughton not timmy turner get it right
+<img width="350" height="251" alt="image" src="https://github.com/user-attachments/assets/f47e1389-c6df-4ec6-a9dd-977bb4108833" />
+
 
 
 </table>

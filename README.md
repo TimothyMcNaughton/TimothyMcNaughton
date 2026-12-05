@@ -11,16 +11,9 @@
   </tr>
   <tr>
     <th align="center">⠀⠀⠀⠀:3<br> 
-
-<img width="350" height="251" alt="Screenshot 2026-12-05 123444" src="https://github.com/user-attachments/assets/d64c7a60-52a1-4179-bca4-67d5189f8f83" />
+scott scott my boyfreen awh awh
 <br>
-erm actually im timmy mcnaughton not timmy turner get it right
-<br>
-<img width="350" height="251" alt="image" src="https://github.com/user-attachments/assets/f47e1389-c6df-4ec6-a9dd-977bb4108833" />
-<br>
-im so fucking sorry i baked it into a cookie
-<br>
-<img width="350" height="251" alt="cookie-oven-560" src="https://github.com/user-attachments/assets/78c23601-7faa-4f70-bdc9-2ae948a829e1" />
+<img width="280" height="280" alt="477f1d67-ab57-49ea-94a8-827c560b1d5d" src="https://github.com/user-attachments/assets/cb78e324-a722-4416-b927-80f23de35a8e" />
 
 
 

@@ -50,16 +50,4 @@ scott scott my boyfreen awh awh
 <img width="470" alt="nyan-cat-cat" src="https://github.com/user-attachments/assets/6264fd20-70ee-4882-b010-f12bd6830d22"><img width="300" alt="Untitled design (2)" src="https://github.com/user-attachments/assets/fd66e471-1d1e-442a-97d7-ecbdab48b403" />
 
 
-<div align="center">
-<details>
-<summary> ᖴIᑕTIOᑎᗩᒪ OTᕼEᖇᔕ! ᗪOᑌᗷᒪEᔕ ᗪᑎI!! </summary>
-wip
-</details>
-</div>
-<div align="center">
-<details>
-<summary> ᑭᗩᔕT ᒪIᖴE ᑭᗩᖇTᑎEᖇᔕ! YᑌᗰEᔕ ᗪᑎI </summary>
- note: I do not feel any sexual and/or romantic attraction to most of these partners. If I do, they are listed in the yumeship section :) wip
-</details>
-</div>
 <img width="3384" height="354" alt="pom poms" src="https://github.com/user-attachments/assets/d59eccba-315d-47de-92dd-da3831b9a26c" />

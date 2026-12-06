@@ -49,5 +49,17 @@ scott scott my boyfreen awh awh
 <br><br>
 <img width="470" alt="nyan-cat-cat" src="https://github.com/user-attachments/assets/6264fd20-70ee-4882-b010-f12bd6830d22"><img width="300" alt="Untitled design (2)" src="https://github.com/user-attachments/assets/fd66e471-1d1e-442a-97d7-ecbdab48b403" />
 
+<table>
+  <tr>
+    <th colspan="2">My Yumes !!</th>
+  </tr>
+  <tr>
+    <th align="center">⠀❤︎ = nonsharing, ★ = selective, iwc
+<details>
+<summary>꒰১ ໒꒱</summary>
+wip
+</details>
+</div>
 
+</table>
 <img width="3384" height="354" alt="pom poms" src="https://github.com/user-attachments/assets/d59eccba-315d-47de-92dd-da3831b9a26c" />

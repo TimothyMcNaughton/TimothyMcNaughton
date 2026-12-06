@@ -12,6 +12,13 @@
   <tr>
     <th align="center">⠀⠀⠀⠀:3<br> 
 <img width="480" height="480" alt="gif" src="https://github.com/user-attachments/assets/abc80365-a2e0-43a9-bac3-4034e131030a" />
+<br>
+im so fucking sorry
+<br>
+<img width= "300" alt="image" src="https://github.com/user-attachments/assets/2aa00fa6-0669-4c23-ae1a-d42cbebe527b" /><img width="290" alt="image" src="https://github.com/user-attachments/assets/bab30f38-5756-4fab-a2d3-cf81b96abff2" />
+<br>
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/10e8a541-d0fe-48cc-83e7-6180d96f77d0" />
+
 
 
 

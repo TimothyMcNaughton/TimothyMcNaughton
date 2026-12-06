@@ -7,13 +7,11 @@
 <div align="center">
 <table>
   <tr>
-    <th colspan="2">Timmys chatbox okk</th>
+    <th colspan="2">༄˖°.🍂.ೃ࿔*:･</th>
   </tr>
   <tr>
     <th align="center">⠀⠀⠀⠀:3<br> 
-scott scott my boyfreen awh awh
-<br>
-<img width="280" height="280" alt="477f1d67-ab57-49ea-94a8-827c560b1d5d" src="https://github.com/user-attachments/assets/cb78e324-a722-4416-b927-80f23de35a8e" />
+<img width="480" height="480" alt="gif" src="https://github.com/user-attachments/assets/abc80365-a2e0-43a9-bac3-4034e131030a" />
 
 
 

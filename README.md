@@ -53,6 +53,11 @@ im so fucking sorry
 <div align="center">
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/4fb054ab-4cf8-4a15-9093-d23e790036a7" /><img width="150" alt="image" src="https://github.com/user-attachments/assets/50097544-3980-444c-a676-30094dff3531" />
 </div>
+<img width="200" alt="stamp" src="https://github.com/user-attachments/assets/5dcde35b-bf47-4130-a3ca-114cbf5679cf" /><img width="200" alt="stamp (1)" src="https://github.com/user-attachments/assets/63b5aa96-1729-4bd0-989e-ce3b694e6cb3" /><img width="200" alt="stamp (2)" src="https://github.com/user-attachments/assets/cc773d33-4a8b-44d5-a854-05b2e0ef14ec" /><img width="200" alt="stamp (3)" src="https://github.com/user-attachments/assets/c62803d2-89dc-46af-8381-1ca270c5ade8" />
+
+
+
+
 <div align="center">
 <table>
   <tr>

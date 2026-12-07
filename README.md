@@ -18,6 +18,8 @@ im so fucking sorry
 <img width= "300" alt="image" src="https://github.com/user-attachments/assets/2aa00fa6-0669-4c23-ae1a-d42cbebe527b" /><img width="290" alt="image" src="https://github.com/user-attachments/assets/bab30f38-5756-4fab-a2d3-cf81b96abff2" />
 <br>
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/10e8a541-d0fe-48cc-83e7-6180d96f77d0" />
+<br>
+<img width="359" height="277" alt="Screenshot 2026-12-07 114505" src="https://github.com/user-attachments/assets/5c96c978-0dc6-4301-8cb1-a5a06da97f84" />
 
 
 

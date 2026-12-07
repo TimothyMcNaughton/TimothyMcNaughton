@@ -29,7 +29,6 @@ im so fucking sorry
 
     
 
-<img width="25" height="32" alt="boyyyy" src="https://github.com/user-attachments/assets/9f3e9069-0914-4100-a63c-3d8bcc17ecc5" /><img width="99" height="56" alt="booyy" src="https://github.com/user-attachments/assets/4e9efc77-89d9-4575-b22f-0543a3780d90" />
 
 
 

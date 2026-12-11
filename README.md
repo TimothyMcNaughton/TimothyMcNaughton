@@ -1,3 +1,5 @@
+[IMPORTANT DOCUMENT PLS READ :) EXPLANATION DOC ABOUT MAGGOT+FFR](https://docs.google.com/document/d/1vBZ41T3DeB1XHxayF-VzffzTpegIznTP4tmVCf7U4Nw/edit?usp=sharing)
+
 revamping sit and heal while you wait also make me gucci morty gift skins or make me gucci morty art i will genuinely start crying from joy
 
 
